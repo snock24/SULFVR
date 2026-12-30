@@ -113,4 +113,4 @@ SULFVR by Dingus. SULFUR is made by Perfect Random and belongs to its owners. Th
 
 ## A note on AI
 
-SULFVR was made with the help of AI. Dingus leads the project: the ideas, the design decisions, the direction and all the testing in the headset. AI helped with writing code. The original game, its art and its sounds were made by the people behind SULFUR.
+SULFVR was made with the help of AI. Dingus leads the project: the ideas, the design decisions, the direction and all the testing in the headset. AI helped with writing code. The original game, its art and its sounds were made by Perfect Random.
