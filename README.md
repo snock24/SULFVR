@@ -36,7 +36,9 @@ Only these guns appear while you play with the mod. The rest of the game's guns 
 - **Holsters on your body.** Guns sit on your shoulder and hip, and your backpack is behind your left shoulder.
 - **Blades you swing.** The katana and the wakizashi cut where you cut.
 - **Grenades you throw.** You can adjust how much the mod helps your throw.
+- **Time to sort your bag.** The game pauses while it is open. You can switch that off in the VR settings.
 - **The amulet on your chest.** Bring it to your face to talk to it.
+- **Food you eat.** Hold it to your mouth for a moment to eat or drink.
 - **Oils and attachments that count.** Reload speed oils change how long a gun takes to be ready, shown by a small pocket watch.
 - **Comfort options.** Smooth walking or teleport, smooth or snap turning, a darker edge while moving, and eye height.
 
@@ -47,7 +49,7 @@ You need SULFUR on Steam, Windows, and a PC VR headset with two controllers.
 1. Download **BepInEx_win_x64_5.4.23.6.zip** from the [BepInEx 5 page](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6). BepInEx is the free mod loader that SULFVR runs on. Version 6 does not work.
 2. Open the game folder. In Steam, right-click SULFUR, then choose **Manage** and **Browse local files**.
 3. Extract the BepInEx zip into that folder. `winhttp.dll` must sit next to `Sulfur.exe`.
-4. Download **SULFVR-1.0.0.zip** from the [releases page](../../releases) and extract it into the same folder. The "Source code" files there are not the mod.
+4. Download **SULFVR-1.0.1.zip** from the [releases page](../../releases) and extract it into the same folder. The "Source code" files there are not the mod.
 5. Connect your headset to your PC and start SULFUR. The first time, a message on your desktop says that SULFVR is set up, and the game closes.
 6. Start SULFUR again. You are in VR.
 
@@ -78,7 +80,10 @@ The same list is in the main menu of the game. Button names are for Quest Touch 
 | X | Use, open, talk |
 | Hold Y or B, empty hand | Quick slots |
 | Right grip at the shoulder or hip | Draw or holster a gun |
-| Left grip at the left shoulder | Backpack |
+| Food held to your mouth | Eat or drink |
+| Left grip at the left shoulder | Take out the bag |
+| Bag brought back to the left shoulder | Put it away |
+| Turn your wrist while placing an item | Turn it in the bag |
 | Amulet to your face | Talk to it |
 | Menu button | Pause and VR settings |
 | Press both sticks | Recenter the view |
