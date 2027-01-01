@@ -50,7 +50,7 @@ You need SULFUR on Steam, Windows, and a PC VR headset with two controllers.
 1. Download **BepInEx_win_x64_5.4.23.6.zip** from the [BepInEx 5 page](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6). BepInEx is the free mod loader that SULFVR runs on. Version 6 does not work.
 2. Open the game folder. In Steam, right-click SULFUR, then choose **Manage** and **Browse local files**.
 3. Extract the BepInEx zip into that folder. `winhttp.dll` must sit next to `Sulfur.exe`.
-4. Download **SULFVR-1.0.2.zip** from the [releases page](../../releases) and extract it into the same folder. The "Source code" files there are not the mod.
+4. Download **SULFVR-1.0.3.zip** from the [releases page](../../releases) and extract it into the same folder. The "Source code" files there are not the mod.
 5. Connect your headset to your PC and start SULFUR. The first time, a message on your desktop says that SULFVR is set up, and the game closes.
 6. Start SULFUR again. You are in VR.
 
